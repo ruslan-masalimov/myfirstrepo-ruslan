@@ -1,4 +1,12 @@
 title: "Під поверхнею"
-description: "Дайвінг"
+description: "Нотатки про світло, рух і кольори рифу"
 theme: jekyll-theme-cayman
 show_downloads: false
+lang: uk
+titles_from_headings:
+  strip_title: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: uk
